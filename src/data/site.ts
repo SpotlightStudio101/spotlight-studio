@@ -5,7 +5,7 @@ export const showTestimonials = false;
 export const site = {
   name: "Quentin Moulédous",
   siret: "993 706 506 00017",
-  email: "contact@spotlightstudio.fr",
+  email: "contact@quentinmouledous.fr",
   instagramUrl: "https://www.instagram.com/quentinmouledousfilms",
   linkedinUrl: "https://www.linkedin.com/in/quentin-mouledous-b77606359/",
   youtubeUrl: "https://www.youtube.com/@SpotlightStudioFR",

@@ -403,7 +403,7 @@ const en = {
       },
       {
         title: "Contact",
-        body: "contact@spotlightstudio.fr",
+        body: "contact@quentinmouledous.fr",
       },
       {
         title: "Hosting",
@@ -876,7 +876,7 @@ const fr: typeof en = {
       },
       {
         title: "Contact",
-        body: "contact@spotlightstudio.fr",
+        body: "contact@quentinmouledous.fr",
       },
       {
         title: "Hébergement",

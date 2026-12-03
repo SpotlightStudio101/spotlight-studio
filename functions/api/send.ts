@@ -12,7 +12,7 @@ const SUBJECTS: Record<string, string> = {
   home: "Message depuis l'accueil",
 };
 const MAX_FIELD_LENGTH = 5000;
-const FROM = `${site.name} <site@spotlightstudio.fr>`;
+const FROM = `${site.name} <site@quentinmouledous.fr>`;
 
 const escapeHtml = (value: string) =>
   value.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);

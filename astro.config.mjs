@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://spotlightstudio.fr',
+  site: 'https://quentinmouledous.fr',
   i18n: {
     defaultLocale: 'fr',
     locales: ['en', 'fr'],
